@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Textviewer</string>
+
+    <!-- Welcome screen -->
+    <string name="welcome_title">Open a text file to start reading</string>
+    <string name="welcome_subtitle">Choose a .txt file. Your place is saved in every book.</string>
+    <string name="welcome_open">Open a .txt file</string>
+    <string name="continue_reading">Continue reading</string>
+
+    <!-- Top bar -->
+    <string name="action_open">Open</string>
+    <string name="cd_contents">Contents, bookmarks and recent books</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_bookmark_add">Bookmark this page</string>
+    <string name="cd_bookmark_remove">Remove bookmark</string>
+    <string name="cd_settings">Text and page settings</string>
+
+    <!-- Bottom bar -->
+    <string name="cd_prev_page">Previous page</string>
+    <string name="cd_next_page">Next page</string>
+    <string name="page_of">Page %1$s of %2$d (%3$d%%)</string>
+    <string name="page_of_pending">Page %1$s of %2$d…</string>
+    <string name="page_only">Page %1$d</string>
+    <string name="recent_progress">%1$d%% read</string>
+    <string name="laying_out_pages">Laying out pages…</string>
+
+    <!-- Contents / Bookmarks / Recent sheet -->
+    <string name="tab_contents">Contents</string>
+    <string name="tab_bookmarks">Bookmarks</string>
+    <string name="tab_recent">Recent</string>
+    <string name="empty_recent">Books you open will be listed here.</string>
+    <string name="empty_no_book">Open a book first.</string>
+    <string name="empty_bookmarks">No bookmarks yet. Tap the bookmark button to mark the page you’re on.</string>
+    <string name="empty_contents">No chapter headings were found in this file.</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search in book</string>
+    <string name="search_no_matches">No matches</string>
+    <string name="search_count">%1$d / %2$d</string>
+    <string name="cd_search_prev">Previous match</string>
+    <string name="cd_search_next">Next match</string>
+    <string name="cd_search_close">Close search</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Text and page settings</string>
+    <string name="page_color">Page color</string>
+    <string name="theme_paper">Paper</string>
+    <string name="theme_sepia">Sepia</string>
+    <string name="theme_green">Green</string>
+    <string name="theme_night">Night</string>
+    <string name="text_size">Text size</string>
+    <string name="cd_size_down">Smaller</string>
+    <string name="cd_size_up">Larger</string>
+    <string name="line_spacing">Line spacing</string>
+    <string name="font">Font</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_sans">Sans</string>
+    <string name="font_mono">Monospace</string>
+    <string name="options">Options</string>
+    <string name="two_pages_on">Two pages side by side: on</string>
+    <string name="two_pages_off">Two pages side by side: off</string>
+    <string name="animate_on">Page-turn animation: on</string>
+    <string name="animate_off">Page-turn animation: off</string>
+    <string name="join_auto">Join broken lines: auto</string>
+    <string name="join_on">Join broken lines: on</string>
+    <string name="join_off">Join broken lines: off</string>
+    <string name="cd_join_hint">Files saved with a line break every 70 or so characters read better joined into paragraphs</string>
+    <string name="encoding_value">Encoding: %1$s</string>
+    <string name="cd_encoding_hint">Change this if letters look garbled</string>
+    <string name="enc_auto">Auto detect</string>
+    <string name="enc_utf8">UTF-8</string>
+    <string name="enc_utf16le">UTF-16 LE</string>
+    <string name="enc_utf16be">UTF-16 BE</string>
+    <string name="enc_cp949">Korean (CP949 / EUC-KR)</string>
+    <string name="enc_sjis">Japanese (Shift-JIS)</string>
+    <string name="enc_gbk">Chinese (GBK)</string>
+    <string name="language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_english">English</string>
+    <string name="lang_korean">한국어</string>
+
+    <!-- Messages -->
+    <string name="msg_cant_open_title">Couldn’t open file</string>
+    <string name="msg_cant_open">This file couldn’t be opened.\n\n%1$s</string>
+    <string name="msg_empty_title">No text</string>
+    <string name="msg_empty">This file has no text in it.</string>
+    <string name="msg_read_error">This file couldn’t be read again.\n\n%1$s</string>
+    <string name="ok">OK</string>
+</resources>
