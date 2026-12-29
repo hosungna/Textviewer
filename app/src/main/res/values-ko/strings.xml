@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Textviewer</string>
+
+    <!-- 시작 화면 -->
+    <string name="welcome_title">텍스트 파일을 열어 읽기를 시작하세요</string>
+    <string name="welcome_subtitle">.txt 파일을 선택하세요. 읽던 위치는 책마다 자동으로 저장됩니다.</string>
+    <string name="welcome_open">텍스트 파일(.txt) 열기</string>
+    <string name="continue_reading">최근 읽은 책</string>
+
+    <!-- 상단 바 -->
+    <string name="action_open">책 열기</string>
+    <string name="cd_contents">목차, 책갈피, 최근 읽은 책</string>
+    <string name="cd_search">검색</string>
+    <string name="cd_bookmark_add">이 페이지에 책갈피 꽂기</string>
+    <string name="cd_bookmark_remove">책갈피 지우기</string>
+    <string name="cd_settings">글자 및 페이지 설정</string>
+
+    <!-- 하단 바 -->
+    <string name="cd_prev_page">이전 페이지</string>
+    <string name="cd_next_page">다음 페이지</string>
+    <string name="page_of">페이지 %1$s / %2$d (%3$d%%)</string>
+    <string name="page_of_pending">페이지 %1$s / %2$d…</string>
+    <string name="page_only">%1$d쪽</string>
+    <string name="recent_progress">%1$d%% 읽음</string>
+    <string name="laying_out_pages">페이지를 나누는 중…</string>
+
+    <!-- 목차 / 책갈피 / 최근 -->
+    <string name="tab_contents">목차</string>
+    <string name="tab_bookmarks">책갈피</string>
+    <string name="tab_recent">최근</string>
+    <string name="empty_recent">연 책이 여기에 표시됩니다.</string>
+    <string name="empty_no_book">먼저 책을 열어 주세요.</string>
+    <string name="empty_bookmarks">아직 책갈피가 없습니다. 책갈피 버튼을 눌러 현재 페이지를 표시하세요.</string>
+    <string name="empty_contents">이 파일에서 장 제목을 찾지 못했습니다.</string>
+
+    <!-- 검색 -->
+    <string name="search_hint">책에서 검색</string>
+    <string name="search_no_matches">검색 결과 없음</string>
+    <string name="search_count">%1$d / %2$d</string>
+    <string name="cd_search_prev">이전 결과</string>
+    <string name="cd_search_next">다음 결과</string>
+    <string name="cd_search_close">검색 닫기</string>
+
+    <!-- 설정 -->
+    <string name="settings_title">글자 및 페이지 설정</string>
+    <string name="page_color">페이지 색상</string>
+    <string name="theme_paper">종이</string>
+    <string name="theme_sepia">세피아</string>
+    <string name="theme_green">그린</string>
+    <string name="theme_night">야간</string>
+    <string name="text_size">글자 크기</string>
+    <string name="cd_size_down">작게</string>
+    <string name="cd_size_up">크게</string>
+    <string name="line_spacing">줄 간격</string>
+    <string name="font">글꼴</string>
+    <string name="font_serif">명조</string>
+    <string name="font_sans">고딕</string>
+    <string name="font_mono">고정폭</string>
+    <string name="options">옵션</string>
+    <string name="two_pages_on">두 페이지 보기: 켬</string>
+    <string name="two_pages_off">두 페이지 보기: 끔</string>
+    <string name="animate_on">넘김 효과: 켬</string>
+    <string name="animate_off">넘김 효과: 끔</string>
+    <string name="join_auto">끊긴 줄 합치기: 자동</string>
+    <string name="join_on">끊긴 줄 합치기: 켬</string>
+    <string name="join_off">끊긴 줄 합치기: 끔</string>
+    <string name="cd_join_hint">70자 안팎마다 줄이 끊긴 파일은 문단으로 합치면 더 읽기 좋습니다</string>
+    <string name="encoding_value">인코딩: %1$s</string>
+    <string name="cd_encoding_hint">글자가 깨져 보이면 바꿔 보세요</string>
+    <string name="enc_auto">자동 감지</string>
+    <string name="enc_utf8">UTF-8</string>
+    <string name="enc_utf16le">UTF-16 LE</string>
+    <string name="enc_utf16be">UTF-16 BE</string>
+    <string name="enc_cp949">한국어 (CP949 / EUC-KR)</string>
+    <string name="enc_sjis">일본어 (Shift-JIS)</string>
+    <string name="enc_gbk">중국어 (GBK)</string>
+    <string name="language">언어</string>
+    <string name="lang_system">시스템</string>
+    <string name="lang_english">English</string>
+    <string name="lang_korean">한국어</string>
+
+    <!-- 메시지 -->
+    <string name="msg_cant_open_title">파일을 열 수 없습니다</string>
+    <string name="msg_cant_open">이 파일을 열 수 없습니다.\n\n%1$s</string>
+    <string name="msg_empty_title">텍스트 없음</string>
+    <string name="msg_empty">이 파일에는 읽을 텍스트가 없습니다.</string>
+    <string name="msg_read_error">이 파일을 다시 읽을 수 없습니다.\n\n%1$s</string>
+    <string name="ok">확인</string>
+</resources>
